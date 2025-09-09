@@ -36,7 +36,3 @@ export default TodoForm;
 
 
 
-// This component renders a form for adding new todos with an input field and a submit button.
-// The input field allows users to type in their todo item, and the button submits the form     
-// to add the todo. The form is styled with Tailwind CSS classes for a clean and modern look.
-// The input field has a placeholder text "Write Todo..." and the button is labeled "Add Todo"                                                                                        

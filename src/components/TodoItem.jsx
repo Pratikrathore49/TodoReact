@@ -64,7 +64,3 @@ function TodoItem({ todo }) {
 }
 
 export default TodoItem;
-// This component renders a single todo item with a checkbox, editable text input, and buttons for editing and deleting the todo.
-// The checkbox indicates whether the todo is completed, and the text input allows users to edit the    
-// todo message. The component also includes buttons for saving changes or deleting the todo.
-// The styling is done using Tailwind CSS classes for a modern and responsive design. 
